@@ -1,0 +1,188 @@
+match_id,period,minute,match_minute,team,is_home,scorer,display_name,goal_type,xg
+3930166,2,61,61.52,Czech Republic,False,Lukáš Provod,Lukáš Provod,Open Play,0.0359
+3930166,2,68,68.87,Portugal,True,Own goal,Own goal,Own goal,
+3930166,2,91,91.18,Portugal,True,Francisco Fernandes Conceição,Francisco Conceição,Open Play,0.59
+3930159,1,11,11.92,Switzerland,False,Kwadwo Duah,Kwadwo Duah,Open Play,0.3886
+3930159,1,44,44.7,Switzerland,False,Michel Aebischer,Michel Aebischer,Open Play,0.0356
+3930159,2,65,65.42,Hungary,True,Barnabás Varga,Barnabás Varga,Open Play,0.5797
+3930159,2,92,92.67,Switzerland,False,Breel-Donald Embolo,Breel Embolo,Open Play,0.4427
+3930163,1,12,12.18,England,False,Jude Bellingham,Jude Bellingham,Open Play,0.2891
+3930178,2,54,54.28,Croatia,True,Luka Modrić,Luka Modrić,Open Play,0.4853
+3930178,2,97,97.35,Italy,False,Mattia Zaccagni,Mattia Zaccagni,Open Play,0.1107
+3930160,1,28,28.13,Spain,True,Álvaro Borja Morata Martín,Álvaro Morata,Open Play,0.4253
+3930160,1,31,31.4,Spain,True,Fabián Ruiz Peña,Fabián Ruiz,Open Play,0.0561
+3930160,1,46,46.9,Spain,True,Daniel Carvajal Ramos,Daniel Carvajal,Open Play,0.301
+3930170,2,68,68.1,Slovenia,True,Žan Karničnik,Žan Karničnik,Open Play,0.3383
+3930170,2,94,94.98,Serbia,False,Luka Jović,Luka Jović,Open Play,0.1417
+3938643,2,55,55.62,France,True,Kylian Mbappé Lottin,Kylian Mbappé,Penalty,0.7835
+3938643,2,78,78.22,Poland,False,Robert Lewandowski,Robert Lewandowski,Penalty,0.7835
+3938641,1,8,8.75,Austria,False,Gernot Trauner,Gernot Trauner,Open Play,0.1261
+3938641,1,29,29.6,Poland,True,Krzysztof Piątek,Krzysztof Piątek,Open Play,0.4451
+3938641,2,65,65.97,Austria,False,Christoph Baumgartner,Christoph Baumgartner,Open Play,0.1424
+3938641,2,77,77.83,Austria,False,Marko Arnautović,Marko Arnautović,Penalty,0.7835
+3938642,1,48,48.33,Georgia,True,Georges Mikautadze,Georges Mikautadze,Penalty,0.7835
+3938642,2,58,58.12,Czech Republic,False,Patrik Schick,Patrik Schick,Open Play,0.719
+3938639,1,24,24.95,Turkey,True,Mert Müldür,Mert Müldür,Open Play,0.0487
+3938639,1,31,31.73,Georgia,False,Georges Mikautadze,Georges Mikautadze,Open Play,0.199
+3938639,2,64,64.9,Turkey,True,Arda Güler,Arda Güler,Open Play,0.0187
+3938639,2,96,96.48,Turkey,True,Muhammed Kerem Aktürkoğlu,Kerem Aktürkoglu,Open Play,0.4724
+3938638,1,28,28.77,Romania,True,Nicolae Claudiu Stanciu,Nicolae Stanciu,Open Play,0.0463
+3938638,2,52,52.4,Romania,True,Răzvan Gabriel Marin,Răzvan Marin,Open Play,0.02
+3938638,2,56,56.45,Romania,True,Denis Mihai Drăguş,Denis Dragus,Open Play,0.883
+3938640,1,16,16.93,Slovakia,True,Ivan Schranz,Ivan Schranz,Open Play,0.144
+3938640,2,53,53.12,Ukraine,False,Mykola Shaparenko,Mykola Shaparenko,Open Play,0.2398
+3938640,2,79,79.08,Ukraine,False,Roman Yaremchuk,Roman Yaremchuk,Open Play,0.3864
+3938637,1,15,15.83,Poland,True,Adam Buksa,Adam Buksa,Open Play,0.0872
+3938637,1,28,28.82,Netherlands,False,Cody Mathès Gakpo,Cody Gakpo,Open Play,0.0483
+3938637,2,82,82.7,Netherlands,False,Wout Weghorst,Wout Weghorst,Open Play,0.0946
+3938644,1,1,1.53,Georgia,True,Khvicha Kvaratskhelia,Kvara,Open Play,0.1367
+3938644,2,56,56.22,Georgia,True,Georges Mikautadze,Georges Mikautadze,Penalty,0.7835
+3941019,2,84,84.5,France,True,Own goal,Own goal,Own goal,
+3942227,2,74,74.23,Switzerland,False,Breel-Donald Embolo,Breel Embolo,Open Play,0.6736
+3942227,2,79,79.77,England,True,Bukayo Saka,Bukayo Saka,Open Play,0.0271
+3930174,1,20,20.97,Portugal,False,Bernardo Mota Veiga de Carvalho e Silva,Bernardo Silva,Open Play,0.3171
+3930174,1,28,28.0,Portugal,False,Own goal,Own goal,Own goal,
+3930174,2,55,55.05,Portugal,False,Bruno Miguel Borges Fernandes,Bruno Fernandes,Open Play,0.8519
+3930162,1,16,16.6,Denmark,False,Christian Dannemann Eriksen,Christian Eriksen,Open Play,0.2767
+3930162,2,76,76.43,Slovenia,True,Erik Janža,Erik Janža,Open Play,0.0128
+3930176,1,27,27.87,Switzerland,True,Dan Ndoye,Dan Ndoye,Open Play,0.1812
+3930176,2,91,91.1,Germany,False,Niclas Füllkrug,Niclas Füllkrug,Open Play,0.1629
+3930169,1,12,12.63,Scotland,True,Scott McTominay,Scott McTominay,Open Play,0.0625
+3930169,1,25,25.57,Switzerland,False,Xherdan Shaqiri,Xherdan Shaqiri,Open Play,0.0858
+3942819,1,6,6.68,Netherlands,True,Xavi Simons,Xavi Simons,Open Play,0.0489
+3942819,1,17,17.57,England,False,Harry Kane,Harry Kane,Penalty,0.7835
+3942819,2,90,90.0,England,False,Ollie Watkins,Ollie Watkins,Open Play,0.0355
+3943043,2,46,46.15,Spain,True,Nicholas Williams Arthuer,Nico Williams,Open Play,0.1125
+3943043,2,72,72.13,England,False,Cole Palmer,Cole Palmer,Open Play,0.0379
+3943043,2,85,85.93,Spain,True,Mikel Oyarzabal Ugarte,Mikel Oyarzabal,Open Play,0.2833
+3942752,1,8,8.02,France,False,Randal Kolo Muani,Randal Kolo,Open Play,0.2713
+3942752,1,20,20.25,Spain,True,Lamine Yamal Nasraoui Ebana,Lamine Yamal,Open Play,0.0268
+3942752,1,24,24.38,Spain,True,Daniel Olmo Carvajal,Daniel Olmo,Open Play,0.0739
+3942382,1,34,34.78,Turkey,False,Samet Akaydin,Samet Akaydin,Open Play,0.2457
+3942382,2,69,69.9,Netherlands,True,Stefan de Vrij,Stefan de Vrij,Open Play,0.0613
+3942382,2,75,75.45,Netherlands,True,Own goal,Own goal,Own goal,
+3930180,1,5,5.82,Austria,False,Own goal,Own goal,Own goal,
+3930180,2,46,46.2,Netherlands,True,Cody Mathès Gakpo,Cody Gakpo,Open Play,0.1261
+3930180,2,58,58.52,Austria,False,Romano Schmid,Romano Schmid,Open Play,0.1798
+3930180,2,74,74.88,Netherlands,True,Memphis Depay,Memphis Depay,Open Play,0.1218
+3930180,2,79,79.93,Austria,False,Marcel Sabitzer,Marcel Sabitzer,Open Play,0.1324
+3930171,1,17,17.35,England,False,Harry Kane,Harry Kane,Open Play,0.4549
+3930171,1,33,33.6,Denmark,True,Morten Hjulmand,Morten Hjulmand,Open Play,0.0194
+3942226,2,51,51.0,Spain,True,Daniel Olmo Carvajal,Daniel Olmo,Open Play,0.1632
+3942226,2,88,88.35,Germany,False,Florian Wirtz,Florian Wirtz,Open Play,0.1196
+3942226,4,118,118.88,Spain,True,Mikel Merino Zazón,Mikel Merino,Open Play,0.2007
+3930184,2,50,50.8,Turkey,False,Hakan Çalhanoğlu,Hakan Çalhanoğlu,Open Play,0.0712
+3930184,2,65,65.42,Czech Republic,True,Tomáš Souček,Tomáš Souček,Open Play,0.1198
+3930184,2,93,93.75,Turkey,False,Cenk Tosun,Cenk Tosun,Open Play,0.086
+3941022,1,0,0.97,Turkey,False,Merih Demiral,Merih Demiral,Open Play,0.4581
+3941022,2,58,58.85,Turkey,False,Merih Demiral,Merih Demiral,Open Play,0.1548
+3941022,2,65,65.88,Austria,True,Michael Gregoritsch,Michael Gregoritsch,Open Play,0.5777
+3941021,1,19,19.12,Netherlands,False,Cody Mathès Gakpo,Cody Gakpo,Open Play,0.047
+3941021,2,82,82.38,Netherlands,False,Donyell Malen,Donyell Malen,Open Play,0.3983
+3941021,2,92,92.7,Netherlands,False,Donyell Malen,Donyell Malen,Open Play,0.3514
+3941018,1,17,17.23,Georgia,False,Own goal,Own goal,Own goal,
+3941018,1,38,38.17,Spain,True,Rodrigo Hernández Cascante,Rodri,Open Play,0.0665
+3941018,2,50,50.67,Spain,True,Fabián Ruiz Peña,Fabián Ruiz,Open Play,0.2991
+3941018,2,74,74.67,Spain,True,Nicholas Williams Arthuer,Nico Williams,Open Play,0.215
+3941018,2,82,82.58,Spain,True,Daniel Olmo Carvajal,Daniel Olmo,Open Play,0.1281
+3941017,1,24,24.38,Slovakia,False,Ivan Schranz,Ivan Schranz,Open Play,0.528
+3941017,2,94,94.55,England,True,Jude Bellingham,Jude Bellingham,Open Play,0.1032
+3941017,3,90,90.85,England,True,Harry Kane,Harry Kane,Open Play,0.4972
+3930179,1,12,12.53,Spain,False,Ferrán Torres García,Ferrán Torres,Open Play,0.1036
+3940983,2,52,52.97,Germany,True,Kai Havertz,Kai Havertz,Penalty,0.7835
+3940983,2,67,67.8,Germany,True,Jamal Musiala,Jamal Musiala,Open Play,0.2564
+3940878,1,36,36.33,Switzerland,True,Remo Freuler,Remo Freuler,Open Play,0.1441
+3940878,2,45,45.45,Switzerland,True,Ruben Vargas,Ruben Vargas,Open Play,0.0448
+3930177,2,99,99.55,Hungary,False,Kevin Csoboth,Kevin Csoboth,Open Play,0.2629
+3930172,2,54,54.07,Spain,True,Own goal,Own goal,Own goal,
+3930167,1,10,10.25,Albania,False,Qazim Laçi,Qazim Laçi,Open Play,0.1527
+3930167,2,73,73.32,Croatia,True,Andrej Kramarić,Andrej Kramarić,Open Play,0.1796
+3930167,2,75,75.73,Croatia,True,Own goal,Own goal,Own goal,
+3930167,2,94,94.38,Albania,False,Klaus Gjasula,Klaus Gjasula,Open Play,0.1145
+3930168,1,21,21.73,Germany,True,Jamal Musiala,Jamal Musiala,Open Play,0.1768
+3930168,2,66,66.33,Germany,True,İlkay Gündoğan,İlkay Gündoğan,Open Play,0.2239
+3930165,1,37,37.52,France,False,Own goal,Own goal,Own goal,
+3930164,1,6,6.08,Slovakia,False,Ivan Schranz,Ivan Schranz,Open Play,0.0667
+3930161,1,0,0.38,Albania,False,Nedim Bajrami,Nedim Bajrami,Open Play,0.0862
+3930161,1,10,10.25,Italy,True,Alessandro Bastoni,Alessandro Bastoni,Open Play,0.1378
+3930161,1,15,15.87,Italy,True,Nicolò Barella,Nicolò Barella,Open Play,0.0846
+3930183,1,23,23.72,Slovakia,True,Ondrej Duda,Ondrej Duda,Open Play,0.1094
+3930183,1,36,36.3,Romania,False,Răzvan Gabriel Marin,Răzvan Marin,Penalty,0.7835
+3930175,1,1,1.23,Belgium,True,Youri Tielemans,Youri Tielemans,Open Play,0.0568
+3930175,2,79,79.02,Belgium,True,Kevin De Bruyne,Kevin De Bruyne,Open Play,0.1767
+3930158,1,9,9.92,Germany,True,Florian Wirtz,Florian Wirtz,Open Play,0.0642
+3930158,1,18,18.72,Germany,True,Jamal Musiala,Jamal Musiala,Open Play,0.0935
+3930158,1,45,45.58,Germany,True,Kai Havertz,Kai Havertz,Penalty,0.7835
+3930158,2,67,67.7,Germany,True,Niclas Füllkrug,Niclas Füllkrug,Open Play,0.114
+3930158,2,86,86.53,Scotland,False,Own goal,Own goal,Own goal,
+3930158,2,92,92.53,Germany,True,Emre Can,Emre Can,Open Play,0.05
+3939991,1,11,11.75,Brazil,True,Raphael Dias Belloli,Raphinha,Free Kick,0.0405
+3939991,1,46,46.95,Colombia,False,Daniel Muñoz Mejía,Daniel Muñoz,Open Play,0.4626
+3939987,2,48,48.18,Venezuela,False,Eduard Alexander Bello Gil,Eduard Bello,Open Play,0.2766
+3939987,2,55,55.37,Venezuela,False,José Salomón Rondón Giménez,Salomón Rondón,Open Play,0.2396
+3939987,2,84,84.37,Venezuela,False,Eric Kleybel Ramírez Matheus,Eric Ramirez,Open Play,0.4588
+3939982,1,7,7.32,Uruguay,True,Facundo Pellistri Rebollo,Facundo Pellistri,Open Play,0.728
+3939982,1,20,20.68,Uruguay,True,Darwin Gabriel Núñez Ribeiro,Darwin Núñez,Open Play,0.0557
+3939982,2,76,76.45,Uruguay,True,Maximiliano Javier Araújo Vilches,Maximiliano Araújo,Open Play,0.193
+3939982,2,80,80.48,Uruguay,True,Federico Santiago Valverde Dipetta,Federico Valverde,Open Play,0.1687
+3939982,2,88,88.68,Uruguay,True,Rodrigo Bentancur Colmán,Rodrigo Bentancur,Open Play,0.2253
+3939980,1,12,12.62,Ecuador,True,Own goal,Own goal,Own goal,
+3939980,1,48,48.27,Ecuador,True,Ray Kendry Páez Andrade,Kendry Páez,Penalty,0.7835
+3939980,2,53,53.43,Jamaica,False,Michail Antonio,Michail Antonio,Open Play,0.4378
+3939980,2,90,90.65,Ecuador,True,Alan Steve Minda García,Alan Steve Minda García,Open Play,0.4708
+3939977,2,87,87.2,Argentina,False,Lautaro Javier Martínez,Lautaro Martínez,Open Play,0.2988
+3939975,1,31,31.92,Colombia,True,Daniel Muñoz Mejía,Daniel Muñoz,Open Play,0.0785
+3939975,1,41,41.42,Colombia,True,Jefferson Andrés Lerma Solís,Jefferson Lerma,Open Play,0.0654
+3939975,2,68,68.48,Paraguay,False,Julio César Enciso Espínola,Julio Enciso,Open Play,0.185
+3939974,1,2,2.43,United States,True,Christian Pulisic,Christian Pulisic,Open Play,0.0267
+3939974,1,43,43.1,United States,True,Folarin Balogun,Folarin Balogun,Open Play,0.071
+3939986,2,46,46.22,Argentina,True,Lautaro Javier Martínez,Lautaro Martínez,Open Play,0.3431
+3939986,2,85,85.68,Argentina,True,Lautaro Javier Martínez,Lautaro Martínez,Open Play,0.3615
+3939971,2,68,68.5,Mexico,True,Gerardo Daniel Arteaga Zamora,Gerardo Arteaga,Open Play,0.0766
+3939979,2,56,56.37,Venezuela,True,José Salomón Rondón Giménez,Salomón Rondón,Penalty,0.7835
+3939990,2,65,65.12,Uruguay,False,Mathías Olivera Miramontes,Mathías Olivera,Open Play,0.538
+3939983,1,34,34.68,Brazil,False,Vinícius José Paixão de Oliveira Júnior,Vinícius Júnior,Open Play,0.3047
+3939983,1,42,42.53,Brazil,False,Sávio Moreira de Oliveira,Sávio,Open Play,0.5905
+3939983,1,49,49.47,Brazil,False,Vinícius José Paixão de Oliveira Júnior,Vinícius Júnior,Open Play,0.3122
+3939983,2,47,47.77,Paraguay,True,Omar Federico Alderete Fernández,Omar Alderete,Open Play,0.0229
+3939983,2,64,64.73,Brazil,False,Lucas Tolentino Coelho de Lima,Lucas Paquetá,Penalty,0.7835
+3939972,1,39,39.13,Ecuador,True,Jeremy Leonel Sarmiento Morante,Jeremy Sarmiento,Open Play,0.0881
+3939972,2,63,63.8,Venezuela,False,Jhonder Leonel Cádiz Fernández,Jhonder Cádiz,Open Play,0.0523
+3939972,2,73,73.6,Venezuela,False,Eduard Alexander Bello Gil,Eduard Bello,Open Play,0.224
+3939978,2,73,73.63,Canada,False,Jonathan David,Jonathan David,Open Play,0.2488
+3939992,1,2,2.82,Costa Rica,True,Francisco Javier Calvo Quesada,Francisco Calvo,Open Play,0.2308
+3939992,1,6,6.48,Costa Rica,True,Josimar Alcócer,Josimar Alcócer,Open Play,0.0413
+3939992,2,54,54.45,Paraguay,False,Ramón Sosa Acosta,Ramón Sosa,Open Play,0.0547
+3942416,1,7,7.62,Colombia,True,Jhon Andrés Córdoba Copete,Jhon Córdoba,Open Play,0.3862
+3942416,1,14,14.92,Colombia,True,James David Rodríguez Rubio,James Rodríguez,Penalty,0.7835
+3942416,1,40,40.15,Colombia,True,Luis Fernando Díaz Marulanda,Luis Díaz,Open Play,0.1529
+3942416,2,69,69.55,Colombia,True,Richard Rios Montoya,Richard,Open Play,0.0156
+3942416,2,93,93.9,Colombia,True,Miguel Ángel Borja Hernández,Miguel Borja,Penalty,0.7835
+3943077,4,111,111.22,Argentina,True,Lautaro Javier Martínez,Lautaro Martínez,Open Play,0.1988
+3943076,1,7,7.53,Uruguay,False,Rodrigo Bentancur Colmán,Rodrigo Bentancur,Open Play,0.0825
+3943076,1,21,21.07,Canada,True,Ismael Koné,Ismael Koné,Open Play,0.2779
+3943076,2,79,79.55,Canada,True,Jonathan David,Jonathan David,Open Play,0.2037
+3943076,2,91,91.72,Uruguay,False,Luis Alberto Suárez Díaz,Luis Suárez,Open Play,0.527
+3942852,1,38,38.7,Colombia,False,Jefferson Andrés Lerma Solís,Jefferson Lerma,Open Play,0.068
+3942785,1,22,22.0,Argentina,True,Julián Álvarez,Julián Álvarez,Open Play,0.55
+3942785,2,50,50.33,Argentina,True,Lionel Andrés Messi Cuccittini,Lionel Messi,Open Play,0.5952
+3939973,1,15,15.02,Uruguay,True,Maximiliano Javier Araújo Vilches,Maximiliano Araújo,Open Play,0.0408
+3939973,2,84,84.77,Uruguay,True,Darwin Gabriel Núñez Ribeiro,Darwin Núñez,Open Play,0.0922
+3939973,2,90,90.72,Uruguay,True,Matías Nicolás Viña Susperreguy,Matías Viña,Open Play,0.0723
+3939973,2,94,94.0,Panama,False,Michael Amir Murillo Bermudez,Michael Murillo,Open Play,0.076
+3942229,1,12,12.72,Canada,False,Jacob Shaffelburg,Jacob Shaffelburg,Open Play,0.1518
+3942229,2,63,63.92,Venezuela,True,José Salomón Rondón Giménez,Salomón Rondón,Open Play,0.019
+3942228,1,34,34.67,Argentina,True,Lisandro Martínez,Lisandro Martínez,Open Play,0.3772
+3942228,2,90,90.83,Ecuador,False,Kevin José Rodríguez Cortez,Kevin Rodríguez,Open Play,0.029
+3939984,1,30,30.17,Colombia,True,Luis Fernando Díaz Marulanda,Luis Díaz,Penalty,0.7835
+3939984,2,58,58.75,Colombia,True,Davinson Sánchez Mina,Davinson Sánchez,Open Play,0.0855
+3939984,2,61,61.9,Colombia,True,Jhon Andrés Córdoba Copete,Jhon Córdoba,Open Play,0.1476
+3939981,1,21,21.7,United States,False,Folarin Balogun,Folarin Balogun,Open Play,0.047
+3939981,1,25,25.27,Panama,True,César Rodolfo Blackman Camarena,César Blackman,Open Play,0.0554
+3939981,2,82,82.87,Panama,True,José Fajardo Nelson,José Fajardo Nelson,Open Play,0.2174
+3939989,1,21,21.57,Panama,False,José Fajardo Nelson,José Fajardo Nelson,Open Play,0.1059
+3939989,2,68,68.33,Bolivia,True,Bruno Miranda Villagomez,Bruno Miranda,Open Play,0.4246
+3939989,2,78,78.13,Panama,False,Eduardo Antonio Guerrero Lozcano,Eduardo Antonio Guerrero Lozcano,Open Play,0.2222
+3939989,2,90,90.15,Panama,False,César Augusto Yanis Velasco,César Augusto Yanis Velasco,Open Play,0.1109
+3939969,2,48,48.07,Argentina,True,Julián Álvarez,Julián Álvarez,Open Play,0.2806
+3939969,2,87,87.38,Argentina,True,Lautaro Javier Martínez,Lautaro Martínez,Open Play,0.4149

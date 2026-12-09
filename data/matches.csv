@@ -1,0 +1,84 @@
+match_id,tournament,competition,season,gender,match_date,kick_off,stage,match_week,home_team_id,home_team,away_team_id,away_team,home_score,away_score,result,went_to_shootout,stadium,referee,match_label
+3930158,Euro 2024,UEFA Euro,2024,male,2024-06-14,19:00:00.000,Group Stage,1,770,Germany,942,Scotland,5,1,Home win,False,Allianz Arena,Clément Turpin,Germany 5-1 Scotland
+3930159,Euro 2024,UEFA Euro,2024,male,2024-06-15,13:00:00.000,Group Stage,1,916,Hungary,773,Switzerland,1,3,Away win,False,RheinEnergieStadion,Slavko Vinčić,Hungary 1-3 Switzerland
+3930160,Euro 2024,UEFA Euro,2024,male,2024-06-15,16:00:00.000,Group Stage,1,772,Spain,785,Croatia,3,0,Home win,False,Olympiastadion Berlin,Michael Oliver,Spain 3-0 Croatia
+3930161,Euro 2024,UEFA Euro,2024,male,2024-06-15,19:00:00.000,Group Stage,1,914,Italy,906,Albania,2,1,Home win,False,Signal-Iduna-Park,Felix Zwayer,Italy 2-1 Albania
+3930162,Euro 2024,UEFA Euro,2024,male,2024-06-16,16:00:00.000,Group Stage,1,944,Slovenia,776,Denmark,1,1,Draw,False,MHPArena,Sandro Schärer,Slovenia 1-1 Denmark
+3930163,Euro 2024,UEFA Euro,2024,male,2024-06-16,19:00:00.000,Group Stage,1,786,Serbia,768,England,0,1,Away win,False,VELTINS-Arena,Daniele Orsato,Serbia 0-1 England
+3938637,Euro 2024,UEFA Euro,2024,male,2024-06-16,13:00:00.000,Group Stage,1,789,Poland,941,Netherlands,1,2,Away win,False,Volksparkstadion,Artur Manuel Ribeiro Soares Dias,Poland 1-2 Netherlands
+3930164,Euro 2024,UEFA Euro,2024,male,2024-06-17,16:00:00.000,Group Stage,1,782,Belgium,908,Slovakia,0,1,Away win,False,Deutsche Bank Park,Halil Umut Meler,Belgium 0-1 Slovakia
+3930165,Euro 2024,UEFA Euro,2024,male,2024-06-17,19:00:00.000,Group Stage,1,915,Austria,771,France,0,1,Away win,False,Merkur Spiel-Arena,Jesús Gil Manzano,Austria 0-1 France
+3938638,Euro 2024,UEFA Euro,2024,male,2024-06-17,13:00:00.000,Group Stage,1,905,Romania,911,Ukraine,3,0,Home win,False,Allianz Arena,Glenn Nyberg,Romania 3-0 Ukraine
+3930166,Euro 2024,UEFA Euro,2024,male,2024-06-18,19:00:00.000,Group Stage,1,780,Portugal,912,Czech Republic,2,1,Home win,False,Red Bull Arena,Marco Guida,Portugal 2-1 Czech Republic
+3938639,Euro 2024,UEFA Euro,2024,male,2024-06-18,16:00:00.000,Group Stage,1,909,Turkey,2138,Georgia,3,1,Home win,False,Signal-Iduna-Park,Facundo Tello Figueroa,Turkey 3-1 Georgia
+3930167,Euro 2024,UEFA Euro,2024,male,2024-06-19,13:00:00.000,Group Stage,2,785,Croatia,906,Albania,2,2,Draw,False,Volksparkstadion,François Letexier,Croatia 2-2 Albania
+3930168,Euro 2024,UEFA Euro,2024,male,2024-06-19,16:00:00.000,Group Stage,2,770,Germany,916,Hungary,2,0,Home win,False,MHPArena,Danny Desmond Makkelie,Germany 2-0 Hungary
+3930169,Euro 2024,UEFA Euro,2024,male,2024-06-19,19:00:00.000,Group Stage,2,942,Scotland,773,Switzerland,1,1,Draw,False,RheinEnergieStadion,Ivan Kružliak,Scotland 1-1 Switzerland
+3930170,Euro 2024,UEFA Euro,2024,male,2024-06-20,13:00:00.000,Group Stage,2,944,Slovenia,786,Serbia,1,1,Draw,False,Allianz Arena,István Kovács,Slovenia 1-1 Serbia
+3930171,Euro 2024,UEFA Euro,2024,male,2024-06-20,16:00:00.000,Group Stage,2,776,Denmark,768,England,1,1,Draw,False,Deutsche Bank Park,Artur Manuel Ribeiro Soares Dias,Denmark 1-1 England
+3930172,Euro 2024,UEFA Euro,2024,male,2024-06-20,19:00:00.000,Group Stage,2,772,Spain,914,Italy,1,0,Home win,False,VELTINS-Arena,Slavko Vinčić,Spain 1-0 Italy
+3930173,Euro 2024,UEFA Euro,2024,male,2024-06-21,19:00:00.000,Group Stage,2,941,Netherlands,771,France,0,0,Draw,False,Trainingszentrum RB Leipzig Platz 1,Anthony Taylor,Netherlands 0-0 France
+3938640,Euro 2024,UEFA Euro,2024,male,2024-06-21,13:00:00.000,Group Stage,2,908,Slovakia,911,Ukraine,1,2,Away win,False,Merkur Spiel-Arena,Michael Oliver,Slovakia 1-2 Ukraine
+3938641,Euro 2024,UEFA Euro,2024,male,2024-06-21,16:00:00.000,Group Stage,2,789,Poland,915,Austria,1,3,Away win,False,Olympiastadion Berlin,Halil Umut Meler,Poland 1-3 Austria
+3939969,Copa America 2024,Copa America,2024,male,2024-06-21,00:00:00.000,Group Stage,1,779,Argentina,1833,Canada,2,0,Home win,False,Mercedes-Benz Stadium,Jesús Valenzuela Sáez,Argentina 2-0 Canada
+3930174,Euro 2024,UEFA Euro,2024,male,2024-06-22,16:00:00.000,Group Stage,2,909,Turkey,780,Portugal,0,3,Away win,False,Signal-Iduna-Park,Felix Zwayer,Turkey 0-3 Portugal
+3930175,Euro 2024,UEFA Euro,2024,male,2024-06-22,19:00:00.000,Group Stage,2,782,Belgium,905,Romania,2,0,Home win,False,RheinEnergieStadion,Szymon Marciniak,Belgium 2-0 Romania
+3938642,Euro 2024,UEFA Euro,2024,male,2024-06-22,13:00:00.000,Group Stage,2,2138,Georgia,912,Czech Republic,1,1,Draw,False,Volksparkstadion,Daniel Siebert,Georgia 1-1 Czech Republic
+3939970,Copa America 2024,Copa America,2024,male,2024-06-22,00:00:00.000,Group Stage,1,784,Peru,3562,Chile,0,0,Draw,False,AT&T Stadium,Wilton Pereira Sampaio,Peru 0-0 Chile
+3939972,Copa America 2024,Copa America,2024,male,2024-06-22,22:00:00.000,Group Stage,1,3565,Ecuador,3563,Venezuela,1,2,Away win,False,Levi''s Stadium,Wilmar Alexander Roldán Pérez,Ecuador 1-2 Venezuela
+3930176,Euro 2024,UEFA Euro,2024,male,2024-06-23,19:00:00.000,Group Stage,3,773,Switzerland,770,Germany,1,1,Draw,False,Deutsche Bank Park,Daniele Orsato,Switzerland 1-1 Germany
+3930177,Euro 2024,UEFA Euro,2024,male,2024-06-23,19:00:00.000,Group Stage,3,942,Scotland,916,Hungary,0,1,Away win,False,MHPArena,Facundo Tello Figueroa,Scotland 0-1 Hungary
+3939971,Copa America 2024,Copa America,2024,male,2024-06-23,01:00:00.000,Group Stage,1,794,Mexico,2305,Jamaica,1,0,Home win,False,NRG Stadium,Ismail Elfath,Mexico 1-0 Jamaica
+3939974,Copa America 2024,Copa America,2024,male,2024-06-23,22:00:00.000,Group Stage,1,1839,United States,3564,Bolivia,2,0,Home win,False,AT&T Stadium,Maurizio Mariani,United States 2-0 Bolivia
+3930178,Euro 2024,UEFA Euro,2024,male,2024-06-24,19:00:00.000,Group Stage,3,785,Croatia,914,Italy,1,1,Draw,False,Red Bull Arena,Danny Desmond Makkelie,Croatia 1-1 Italy
+3930179,Euro 2024,UEFA Euro,2024,male,2024-06-24,19:00:00.000,Group Stage,3,906,Albania,772,Spain,0,1,Away win,False,Merkur Spiel-Arena,Glenn Nyberg,Albania 0-1 Spain
+3939973,Copa America 2024,Copa America,2024,male,2024-06-24,01:00:00.000,Group Stage,1,783,Uruguay,798,Panama,3,1,Home win,False,Hard Rock Stadium,Piero Maza Gomez,Uruguay 3-1 Panama
+3939975,Copa America 2024,Copa America,2024,male,2024-06-24,22:00:00.000,Group Stage,1,769,Colombia,3567,Paraguay,2,1,Home win,False,NRG Stadium,Darío Herrera,Colombia 2-1 Paraguay
+3930180,Euro 2024,UEFA Euro,2024,male,2024-06-25,16:00:00.000,Group Stage,3,941,Netherlands,915,Austria,2,3,Away win,False,Olympiastadion Berlin,Ivan Kružliak,Netherlands 2-3 Austria
+3930181,Euro 2024,UEFA Euro,2024,male,2024-06-25,19:00:00.000,Group Stage,3,768,England,944,Slovenia,0,0,Draw,False,RheinEnergieStadion,Clément Turpin,England 0-0 Slovenia
+3930182,Euro 2024,UEFA Euro,2024,male,2024-06-25,19:00:00.000,Group Stage,3,776,Denmark,786,Serbia,0,0,Draw,False,Allianz Arena,François Letexier,Denmark 0-0 Serbia
+3938643,Euro 2024,UEFA Euro,2024,male,2024-06-25,16:00:00.000,Group Stage,3,771,France,789,Poland,1,1,Draw,False,Signal-Iduna-Park,Marco Guida,France 1-1 Poland
+3939976,Copa America 2024,Copa America,2024,male,2024-06-25,01:00:00.000,Group Stage,1,781,Brazil,795,Costa Rica,0,0,Draw,False,SoFi Stadium,César Arturo Ramos Palazuelos,Brazil 0-0 Costa Rica
+3939978,Copa America 2024,Copa America,2024,male,2024-06-25,22:00:00.000,Group Stage,2,784,Peru,1833,Canada,0,1,Away win,False,Children''s Mercy Park,Mario Alberto Escobar Toca,Peru 0-1 Canada
+3930183,Euro 2024,UEFA Euro,2024,male,2024-06-26,16:00:00.000,Group Stage,3,908,Slovakia,905,Romania,1,1,Draw,False,Deutsche Bank Park,Daniel Siebert,Slovakia 1-1 Romania
+3930184,Euro 2024,UEFA Euro,2024,male,2024-06-26,22:00:00.000,Group Stage,3,912,Czech Republic,909,Turkey,1,2,Away win,False,Volksparkstadion,István Kovács,Czech Republic 1-2 Turkey
+3938644,Euro 2024,UEFA Euro,2024,male,2024-06-26,19:00:00.000,Group Stage,3,2138,Georgia,780,Portugal,2,0,Home win,False,VELTINS-Arena,Sandro Schärer,Georgia 2-0 Portugal
+3938645,Euro 2024,UEFA Euro,2024,male,2024-06-26,16:00:00.000,Group Stage,3,911,Ukraine,782,Belgium,0,0,Draw,False,MHPArena,Anthony Taylor,Ukraine 0-0 Belgium
+3939977,Copa America 2024,Copa America,2024,male,2024-06-26,01:00:00.000,Group Stage,2,3562,Chile,779,Argentina,0,1,Away win,False,MetLife Stadium,Andrés Matonte,Chile 0-1 Argentina
+3939980,Copa America 2024,Copa America,2024,male,2024-06-26,22:00:00.000,Group Stage,2,3565,Ecuador,2305,Jamaica,3,1,Home win,False,Allegiant Stadium,Cristián Marcelo Garay Reyes,Ecuador 3-1 Jamaica
+3939979,Copa America 2024,Copa America,2024,male,2024-06-27,01:00:00.000,Group Stage,2,3563,Venezuela,794,Mexico,1,0,Home win,False,SoFi Stadium,Raphael Claus,Venezuela 1-0 Mexico
+3939981,Copa America 2024,Copa America,2024,male,2024-06-27,22:00:00.000,Group Stage,2,798,Panama,1839,United States,2,1,Home win,False,Mercedes-Benz Stadium,Ivan Arcides Barton Cisneros,Panama 2-1 United States
+3939982,Copa America 2024,Copa America,2024,male,2024-06-28,01:00:00.000,Group Stage,2,783,Uruguay,3564,Bolivia,5,0,Home win,False,MetLife Stadium,Juan Gabriel Benítez,Uruguay 5-0 Bolivia
+3939984,Copa America 2024,Copa America,2024,male,2024-06-28,22:00:00.000,Group Stage,2,769,Colombia,795,Costa Rica,3,0,Home win,False,State Farm Stadium,Gustavo Tejera,Colombia 3-0 Costa Rica
+3939983,Copa America 2024,Copa America,2024,male,2024-06-29,01:00:00.000,Group Stage,2,3567,Paraguay,781,Brazil,1,4,Away win,False,Allegiant Stadium,Piero Maza Gomez,Paraguay 1-4 Brazil
+3940878,Euro 2024,UEFA Euro,2024,male,2024-06-29,16:00:00.000,Round of 16,4,773,Switzerland,914,Italy,2,0,Home win,False,Olympiastadion Berlin,Szymon Marciniak,Switzerland 2-0 Italy
+3940983,Euro 2024,UEFA Euro,2024,male,2024-06-29,19:00:00.000,Round of 16,4,770,Germany,776,Denmark,2,0,Home win,False,Signal-Iduna-Park,Michael Oliver,Germany 2-0 Denmark
+3939985,Copa America 2024,Copa America,2024,male,2024-06-30,00:00:00.000,Group Stage,3,1833,Canada,3562,Chile,0,0,Draw,False,Inter&Co Stadium,Wilmar Alexander Roldán Pérez,Canada 0-0 Chile
+3939986,Copa America 2024,Copa America,2024,male,2024-06-30,00:00:00.000,Group Stage,3,779,Argentina,784,Peru,2,0,Home win,False,Hard Rock Stadium,César Arturo Ramos Palazuelos,Argentina 2-0 Peru
+3941017,Euro 2024,UEFA Euro,2024,male,2024-06-30,16:00:00.000,Round of 16,4,768,England,908,Slovakia,2,1,Home win,False,VELTINS-Arena,Halil Umut Meler,England 2-1 Slovakia
+3941018,Euro 2024,UEFA Euro,2024,male,2024-06-30,19:00:00.000,Round of 16,4,772,Spain,2138,Georgia,4,1,Home win,False,RheinEnergieStadion,François Letexier,Spain 4-1 Georgia
+3939987,Copa America 2024,Copa America,2024,male,2024-07-01,00:00:00.000,Group Stage,3,2305,Jamaica,3563,Venezuela,0,3,Away win,False,Q2 Stadium,Maurizio Mariani,Jamaica 0-3 Venezuela
+3939988,Copa America 2024,Copa America,2024,male,2024-07-01,00:00:00.000,Group Stage,3,794,Mexico,3565,Ecuador,0,0,Draw,False,State Farm Stadium,Mario Alberto Escobar Toca,Mexico 0-0 Ecuador
+3941019,Euro 2024,UEFA Euro,2024,male,2024-07-01,16:00:00.000,Round of 16,4,771,France,782,Belgium,1,0,Home win,False,Merkur Spiel-Arena,Glenn Nyberg,France 1-0 Belgium
+3941020,Euro 2024,UEFA Euro,2024,male,2024-07-01,19:00:00.000,Round of 16,4,780,Portugal,944,Slovenia,0,0,Draw,True,Deutsche Bank Park,Daniele Orsato,Portugal 0-0 Slovenia
+3939989,Copa America 2024,Copa America,2024,male,2024-07-02,01:00:00.000,Group Stage,3,3564,Bolivia,798,Panama,1,3,Away win,False,Inter&Co Stadium,Edina Alves Batista,Bolivia 1-3 Panama
+3939990,Copa America 2024,Copa America,2024,male,2024-07-02,01:00:00.000,Group Stage,3,1839,United States,783,Uruguay,0,1,Away win,False,Arrowhead Stadium,Kevin Ortega,United States 0-1 Uruguay
+3941021,Euro 2024,UEFA Euro,2024,male,2024-07-02,16:00:00.000,Round of 16,4,905,Romania,941,Netherlands,0,3,Away win,False,Allianz Arena,Felix Zwayer,Romania 0-3 Netherlands
+3941022,Euro 2024,UEFA Euro,2024,male,2024-07-02,19:00:00.000,Round of 16,4,915,Austria,909,Turkey,1,2,Away win,False,Red Bull Arena,Artur Manuel Ribeiro Soares Dias,Austria 1-2 Turkey
+3939991,Copa America 2024,Copa America,2024,male,2024-07-03,01:00:00.000,Group Stage,3,781,Brazil,769,Colombia,1,1,Draw,False,Levi''s Stadium,Jesús Valenzuela Sáez,Brazil 1-1 Colombia
+3939992,Copa America 2024,Copa America,2024,male,2024-07-03,01:00:00.000,Group Stage,3,795,Costa Rica,3567,Paraguay,2,1,Home win,False,Q2 Stadium,Yael Falcón Pérez,Costa Rica 2-1 Paraguay
+3942226,Euro 2024,UEFA Euro,2024,male,2024-07-05,16:00:00.000,Quarter-finals,5,772,Spain,770,Germany,2,1,Home win,False,MHPArena,Anthony Taylor,Spain 2-1 Germany
+3942228,Copa America 2024,Copa America,2024,male,2024-07-05,01:00:00.000,Quarter-finals,4,779,Argentina,3565,Ecuador,1,1,Draw,True,NRG Stadium,Andrés Matonte,Argentina 1-1 Ecuador
+3942349,Euro 2024,UEFA Euro,2024,male,2024-07-05,19:00:00.000,Quarter-finals,5,780,Portugal,771,France,0,0,Draw,True,Volksparkstadion,Michael Oliver,Portugal 0-0 France
+3942227,Euro 2024,UEFA Euro,2024,male,2024-07-06,16:00:00.000,Quarter-finals,5,768,England,773,Switzerland,1,1,Draw,True,Merkur Spiel-Arena,Daniele Orsato,England 1-1 Switzerland
+3942229,Copa America 2024,Copa America,2024,male,2024-07-06,01:00:00.000,Quarter-finals,4,3563,Venezuela,1833,Canada,1,1,Draw,True,AT&T Stadium,Wilton Pereira Sampaio,Venezuela 1-1 Canada
+3942382,Euro 2024,UEFA Euro,2024,male,2024-07-06,19:00:00.000,Quarter-finals,5,941,Netherlands,909,Turkey,2,1,Home win,False,Olympiastadion Berlin,Clément Turpin,Netherlands 2-1 Turkey
+3942416,Copa America 2024,Copa America,2024,male,2024-07-06,22:00:00.000,Quarter-finals,4,769,Colombia,798,Panama,5,0,Home win,False,State Farm Stadium,Maurizio Mariani,Colombia 5-0 Panama
+3942415,Copa America 2024,Copa America,2024,male,2024-07-07,01:00:00.000,Quarter-finals,4,783,Uruguay,781,Brazil,0,0,Draw,True,Allegiant Stadium,Darío Herrera,Uruguay 0-0 Brazil
+3942752,Euro 2024,UEFA Euro,2024,male,2024-07-09,19:00:00.000,Semi-finals,6,772,Spain,771,France,2,1,Home win,False,Allianz Arena,Slavko Vinčić,Spain 2-1 France
+3942785,Copa America 2024,Copa America,2024,male,2024-07-10,00:00:00.000,Semi-finals,5,779,Argentina,1833,Canada,2,0,Home win,False,MetLife Stadium,Piero Maza Gomez,Argentina 2-0 Canada
+3942819,Euro 2024,UEFA Euro,2024,male,2024-07-10,19:00:00.000,Semi-finals,6,941,Netherlands,768,England,1,2,Away win,False,Signal-Iduna-Park,Felix Zwayer,Netherlands 1-2 England
+3942852,Copa America 2024,Copa America,2024,male,2024-07-11,00:00:00.000,Semi-finals,5,783,Uruguay,769,Colombia,0,1,Away win,False,Bank of America Stadium,César Arturo Ramos Palazuelos,Uruguay 0-1 Colombia
+3943043,Euro 2024,UEFA Euro,2024,male,2024-07-14,19:00:00.000,Final,7,772,Spain,768,England,2,1,Home win,False,Olympiastadion Berlin,François Letexier,Spain 2-1 England
+3943076,Copa America 2024,Copa America,2024,male,2024-07-14,00:00:00.000,3rd Place Final,6,1833,Canada,783,Uruguay,2,2,Draw,True,Bank of America Stadium,Alexis Herrera,Canada 2-2 Uruguay
+3943077,Copa America 2024,Copa America,2024,male,2024-07-15,01:15:00.000,Final,6,779,Argentina,769,Colombia,1,0,Home win,False,Hard Rock Stadium,Raphael Claus,Argentina 1-0 Colombia

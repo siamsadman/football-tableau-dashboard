@@ -1,0 +1,301 @@
+slice,metric,metric_group,ring,pt,angle,is_label
+1,NP goals,Attacking,outer,1,1.2,0
+1,NP goals,Attacking,outer,2,3.709,0
+1,NP goals,Attacking,outer,3,6.218,0
+1,NP goals,Attacking,outer,4,8.727,0
+1,NP goals,Attacking,outer,5,11.236,0
+1,NP goals,Attacking,outer,6,13.745,0
+1,NP goals,Attacking,outer,7,16.255,0
+1,NP goals,Attacking,outer,8,18.764,0
+1,NP goals,Attacking,outer,9,21.273,0
+1,NP goals,Attacking,outer,10,23.782,0
+1,NP goals,Attacking,outer,11,26.291,0
+1,NP goals,Attacking,outer,12,28.8,0
+1,NP goals,Attacking,inner,13,28.8,0
+1,NP goals,Attacking,inner,14,26.291,0
+1,NP goals,Attacking,inner,15,23.782,0
+1,NP goals,Attacking,inner,16,21.273,0
+1,NP goals,Attacking,inner,17,18.764,0
+1,NP goals,Attacking,inner,18,16.255,0
+1,NP goals,Attacking,inner,19,13.745,0
+1,NP goals,Attacking,inner,20,11.236,0
+1,NP goals,Attacking,inner,21,8.727,0
+1,NP goals,Attacking,inner,22,6.218,0
+1,NP goals,Attacking,inner,23,3.709,0
+1,NP goals,Attacking,inner,24,1.2,0
+1,NP goals,Attacking,label,25,15,1
+2,NP xG,Attacking,outer,1,31.2,0
+2,NP xG,Attacking,outer,2,33.709,0
+2,NP xG,Attacking,outer,3,36.218,0
+2,NP xG,Attacking,outer,4,38.727,0
+2,NP xG,Attacking,outer,5,41.236,0
+2,NP xG,Attacking,outer,6,43.745,0
+2,NP xG,Attacking,outer,7,46.255,0
+2,NP xG,Attacking,outer,8,48.764,0
+2,NP xG,Attacking,outer,9,51.273,0
+2,NP xG,Attacking,outer,10,53.782,0
+2,NP xG,Attacking,outer,11,56.291,0
+2,NP xG,Attacking,outer,12,58.8,0
+2,NP xG,Attacking,inner,13,58.8,0
+2,NP xG,Attacking,inner,14,56.291,0
+2,NP xG,Attacking,inner,15,53.782,0
+2,NP xG,Attacking,inner,16,51.273,0
+2,NP xG,Attacking,inner,17,48.764,0
+2,NP xG,Attacking,inner,18,46.255,0
+2,NP xG,Attacking,inner,19,43.745,0
+2,NP xG,Attacking,inner,20,41.236,0
+2,NP xG,Attacking,inner,21,38.727,0
+2,NP xG,Attacking,inner,22,36.218,0
+2,NP xG,Attacking,inner,23,33.709,0
+2,NP xG,Attacking,inner,24,31.2,0
+2,NP xG,Attacking,label,25,45,1
+3,Shots,Attacking,outer,1,61.2,0
+3,Shots,Attacking,outer,2,63.709,0
+3,Shots,Attacking,outer,3,66.218,0
+3,Shots,Attacking,outer,4,68.727,0
+3,Shots,Attacking,outer,5,71.236,0
+3,Shots,Attacking,outer,6,73.745,0
+3,Shots,Attacking,outer,7,76.255,0
+3,Shots,Attacking,outer,8,78.764,0
+3,Shots,Attacking,outer,9,81.273,0
+3,Shots,Attacking,outer,10,83.782,0
+3,Shots,Attacking,outer,11,86.291,0
+3,Shots,Attacking,outer,12,88.8,0
+3,Shots,Attacking,inner,13,88.8,0
+3,Shots,Attacking,inner,14,86.291,0
+3,Shots,Attacking,inner,15,83.782,0
+3,Shots,Attacking,inner,16,81.273,0
+3,Shots,Attacking,inner,17,78.764,0
+3,Shots,Attacking,inner,18,76.255,0
+3,Shots,Attacking,inner,19,73.745,0
+3,Shots,Attacking,inner,20,71.236,0
+3,Shots,Attacking,inner,21,68.727,0
+3,Shots,Attacking,inner,22,66.218,0
+3,Shots,Attacking,inner,23,63.709,0
+3,Shots,Attacking,inner,24,61.2,0
+3,Shots,Attacking,label,25,75,1
+4,On target %,Attacking,outer,1,91.2,0
+4,On target %,Attacking,outer,2,93.709,0
+4,On target %,Attacking,outer,3,96.218,0
+4,On target %,Attacking,outer,4,98.727,0
+4,On target %,Attacking,outer,5,101.236,0
+4,On target %,Attacking,outer,6,103.745,0
+4,On target %,Attacking,outer,7,106.255,0
+4,On target %,Attacking,outer,8,108.764,0
+4,On target %,Attacking,outer,9,111.273,0
+4,On target %,Attacking,outer,10,113.782,0
+4,On target %,Attacking,outer,11,116.291,0
+4,On target %,Attacking,outer,12,118.8,0
+4,On target %,Attacking,inner,13,118.8,0
+4,On target %,Attacking,inner,14,116.291,0
+4,On target %,Attacking,inner,15,113.782,0
+4,On target %,Attacking,inner,16,111.273,0
+4,On target %,Attacking,inner,17,108.764,0
+4,On target %,Attacking,inner,18,106.255,0
+4,On target %,Attacking,inner,19,103.745,0
+4,On target %,Attacking,inner,20,101.236,0
+4,On target %,Attacking,inner,21,98.727,0
+4,On target %,Attacking,inner,22,96.218,0
+4,On target %,Attacking,inner,23,93.709,0
+4,On target %,Attacking,inner,24,91.2,0
+4,On target %,Attacking,label,25,105,1
+5,Box touches,Attacking,outer,1,121.2,0
+5,Box touches,Attacking,outer,2,123.709,0
+5,Box touches,Attacking,outer,3,126.218,0
+5,Box touches,Attacking,outer,4,128.727,0
+5,Box touches,Attacking,outer,5,131.236,0
+5,Box touches,Attacking,outer,6,133.745,0
+5,Box touches,Attacking,outer,7,136.255,0
+5,Box touches,Attacking,outer,8,138.764,0
+5,Box touches,Attacking,outer,9,141.273,0
+5,Box touches,Attacking,outer,10,143.782,0
+5,Box touches,Attacking,outer,11,146.291,0
+5,Box touches,Attacking,outer,12,148.8,0
+5,Box touches,Attacking,inner,13,148.8,0
+5,Box touches,Attacking,inner,14,146.291,0
+5,Box touches,Attacking,inner,15,143.782,0
+5,Box touches,Attacking,inner,16,141.273,0
+5,Box touches,Attacking,inner,17,138.764,0
+5,Box touches,Attacking,inner,18,136.255,0
+5,Box touches,Attacking,inner,19,133.745,0
+5,Box touches,Attacking,inner,20,131.236,0
+5,Box touches,Attacking,inner,21,128.727,0
+5,Box touches,Attacking,inner,22,126.218,0
+5,Box touches,Attacking,inner,23,123.709,0
+5,Box touches,Attacking,inner,24,121.2,0
+5,Box touches,Attacking,label,25,135,1
+6,Key passes,Possession,outer,1,151.2,0
+6,Key passes,Possession,outer,2,153.709,0
+6,Key passes,Possession,outer,3,156.218,0
+6,Key passes,Possession,outer,4,158.727,0
+6,Key passes,Possession,outer,5,161.236,0
+6,Key passes,Possession,outer,6,163.745,0
+6,Key passes,Possession,outer,7,166.255,0
+6,Key passes,Possession,outer,8,168.764,0
+6,Key passes,Possession,outer,9,171.273,0
+6,Key passes,Possession,outer,10,173.782,0
+6,Key passes,Possession,outer,11,176.291,0
+6,Key passes,Possession,outer,12,178.8,0
+6,Key passes,Possession,inner,13,178.8,0
+6,Key passes,Possession,inner,14,176.291,0
+6,Key passes,Possession,inner,15,173.782,0
+6,Key passes,Possession,inner,16,171.273,0
+6,Key passes,Possession,inner,17,168.764,0
+6,Key passes,Possession,inner,18,166.255,0
+6,Key passes,Possession,inner,19,163.745,0
+6,Key passes,Possession,inner,20,161.236,0
+6,Key passes,Possession,inner,21,158.727,0
+6,Key passes,Possession,inner,22,156.218,0
+6,Key passes,Possession,inner,23,153.709,0
+6,Key passes,Possession,inner,24,151.2,0
+6,Key passes,Possession,label,25,165,1
+7,Pass %,Possession,outer,1,181.2,0
+7,Pass %,Possession,outer,2,183.709,0
+7,Pass %,Possession,outer,3,186.218,0
+7,Pass %,Possession,outer,4,188.727,0
+7,Pass %,Possession,outer,5,191.236,0
+7,Pass %,Possession,outer,6,193.745,0
+7,Pass %,Possession,outer,7,196.255,0
+7,Pass %,Possession,outer,8,198.764,0
+7,Pass %,Possession,outer,9,201.273,0
+7,Pass %,Possession,outer,10,203.782,0
+7,Pass %,Possession,outer,11,206.291,0
+7,Pass %,Possession,outer,12,208.8,0
+7,Pass %,Possession,inner,13,208.8,0
+7,Pass %,Possession,inner,14,206.291,0
+7,Pass %,Possession,inner,15,203.782,0
+7,Pass %,Possession,inner,16,201.273,0
+7,Pass %,Possession,inner,17,198.764,0
+7,Pass %,Possession,inner,18,196.255,0
+7,Pass %,Possession,inner,19,193.745,0
+7,Pass %,Possession,inner,20,191.236,0
+7,Pass %,Possession,inner,21,188.727,0
+7,Pass %,Possession,inner,22,186.218,0
+7,Pass %,Possession,inner,23,183.709,0
+7,Pass %,Possession,inner,24,181.2,0
+7,Pass %,Possession,label,25,195,1
+8,Prog carries,Possession,outer,1,211.2,0
+8,Prog carries,Possession,outer,2,213.709,0
+8,Prog carries,Possession,outer,3,216.218,0
+8,Prog carries,Possession,outer,4,218.727,0
+8,Prog carries,Possession,outer,5,221.236,0
+8,Prog carries,Possession,outer,6,223.745,0
+8,Prog carries,Possession,outer,7,226.255,0
+8,Prog carries,Possession,outer,8,228.764,0
+8,Prog carries,Possession,outer,9,231.273,0
+8,Prog carries,Possession,outer,10,233.782,0
+8,Prog carries,Possession,outer,11,236.291,0
+8,Prog carries,Possession,outer,12,238.8,0
+8,Prog carries,Possession,inner,13,238.8,0
+8,Prog carries,Possession,inner,14,236.291,0
+8,Prog carries,Possession,inner,15,233.782,0
+8,Prog carries,Possession,inner,16,231.273,0
+8,Prog carries,Possession,inner,17,228.764,0
+8,Prog carries,Possession,inner,18,226.255,0
+8,Prog carries,Possession,inner,19,223.745,0
+8,Prog carries,Possession,inner,20,221.236,0
+8,Prog carries,Possession,inner,21,218.727,0
+8,Prog carries,Possession,inner,22,216.218,0
+8,Prog carries,Possession,inner,23,213.709,0
+8,Prog carries,Possession,inner,24,211.2,0
+8,Prog carries,Possession,label,25,225,1
+9,Dribbles,Possession,outer,1,241.2,0
+9,Dribbles,Possession,outer,2,243.709,0
+9,Dribbles,Possession,outer,3,246.218,0
+9,Dribbles,Possession,outer,4,248.727,0
+9,Dribbles,Possession,outer,5,251.236,0
+9,Dribbles,Possession,outer,6,253.745,0
+9,Dribbles,Possession,outer,7,256.255,0
+9,Dribbles,Possession,outer,8,258.764,0
+9,Dribbles,Possession,outer,9,261.273,0
+9,Dribbles,Possession,outer,10,263.782,0
+9,Dribbles,Possession,outer,11,266.291,0
+9,Dribbles,Possession,outer,12,268.8,0
+9,Dribbles,Possession,inner,13,268.8,0
+9,Dribbles,Possession,inner,14,266.291,0
+9,Dribbles,Possession,inner,15,263.782,0
+9,Dribbles,Possession,inner,16,261.273,0
+9,Dribbles,Possession,inner,17,258.764,0
+9,Dribbles,Possession,inner,18,256.255,0
+9,Dribbles,Possession,inner,19,253.745,0
+9,Dribbles,Possession,inner,20,251.236,0
+9,Dribbles,Possession,inner,21,248.727,0
+9,Dribbles,Possession,inner,22,246.218,0
+9,Dribbles,Possession,inner,23,243.709,0
+9,Dribbles,Possession,inner,24,241.2,0
+9,Dribbles,Possession,label,25,255,1
+10,Pressures,Defending,outer,1,271.2,0
+10,Pressures,Defending,outer,2,273.709,0
+10,Pressures,Defending,outer,3,276.218,0
+10,Pressures,Defending,outer,4,278.727,0
+10,Pressures,Defending,outer,5,281.236,0
+10,Pressures,Defending,outer,6,283.745,0
+10,Pressures,Defending,outer,7,286.255,0
+10,Pressures,Defending,outer,8,288.764,0
+10,Pressures,Defending,outer,9,291.273,0
+10,Pressures,Defending,outer,10,293.782,0
+10,Pressures,Defending,outer,11,296.291,0
+10,Pressures,Defending,outer,12,298.8,0
+10,Pressures,Defending,inner,13,298.8,0
+10,Pressures,Defending,inner,14,296.291,0
+10,Pressures,Defending,inner,15,293.782,0
+10,Pressures,Defending,inner,16,291.273,0
+10,Pressures,Defending,inner,17,288.764,0
+10,Pressures,Defending,inner,18,286.255,0
+10,Pressures,Defending,inner,19,283.745,0
+10,Pressures,Defending,inner,20,281.236,0
+10,Pressures,Defending,inner,21,278.727,0
+10,Pressures,Defending,inner,22,276.218,0
+10,Pressures,Defending,inner,23,273.709,0
+10,Pressures,Defending,inner,24,271.2,0
+10,Pressures,Defending,label,25,285,1
+11,Tackles + int,Defending,outer,1,301.2,0
+11,Tackles + int,Defending,outer,2,303.709,0
+11,Tackles + int,Defending,outer,3,306.218,0
+11,Tackles + int,Defending,outer,4,308.727,0
+11,Tackles + int,Defending,outer,5,311.236,0
+11,Tackles + int,Defending,outer,6,313.745,0
+11,Tackles + int,Defending,outer,7,316.255,0
+11,Tackles + int,Defending,outer,8,318.764,0
+11,Tackles + int,Defending,outer,9,321.273,0
+11,Tackles + int,Defending,outer,10,323.782,0
+11,Tackles + int,Defending,outer,11,326.291,0
+11,Tackles + int,Defending,outer,12,328.8,0
+11,Tackles + int,Defending,inner,13,328.8,0
+11,Tackles + int,Defending,inner,14,326.291,0
+11,Tackles + int,Defending,inner,15,323.782,0
+11,Tackles + int,Defending,inner,16,321.273,0
+11,Tackles + int,Defending,inner,17,318.764,0
+11,Tackles + int,Defending,inner,18,316.255,0
+11,Tackles + int,Defending,inner,19,313.745,0
+11,Tackles + int,Defending,inner,20,311.236,0
+11,Tackles + int,Defending,inner,21,308.727,0
+11,Tackles + int,Defending,inner,22,306.218,0
+11,Tackles + int,Defending,inner,23,303.709,0
+11,Tackles + int,Defending,inner,24,301.2,0
+11,Tackles + int,Defending,label,25,315,1
+12,Recoveries,Defending,outer,1,331.2,0
+12,Recoveries,Defending,outer,2,333.709,0
+12,Recoveries,Defending,outer,3,336.218,0
+12,Recoveries,Defending,outer,4,338.727,0
+12,Recoveries,Defending,outer,5,341.236,0
+12,Recoveries,Defending,outer,6,343.745,0
+12,Recoveries,Defending,outer,7,346.255,0
+12,Recoveries,Defending,outer,8,348.764,0
+12,Recoveries,Defending,outer,9,351.273,0
+12,Recoveries,Defending,outer,10,353.782,0
+12,Recoveries,Defending,outer,11,356.291,0
+12,Recoveries,Defending,outer,12,358.8,0
+12,Recoveries,Defending,inner,13,358.8,0
+12,Recoveries,Defending,inner,14,356.291,0
+12,Recoveries,Defending,inner,15,353.782,0
+12,Recoveries,Defending,inner,16,351.273,0
+12,Recoveries,Defending,inner,17,348.764,0
+12,Recoveries,Defending,inner,18,346.255,0
+12,Recoveries,Defending,inner,19,343.745,0
+12,Recoveries,Defending,inner,20,341.236,0
+12,Recoveries,Defending,inner,21,338.727,0
+12,Recoveries,Defending,inner,22,336.218,0
+12,Recoveries,Defending,inner,23,333.709,0
+12,Recoveries,Defending,inner,24,331.2,0
+12,Recoveries,Defending,label,25,345,1
