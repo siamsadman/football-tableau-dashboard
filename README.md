@@ -57,13 +57,13 @@ flowchart LR
         M --> TM
         M --> PMS
         PMS --- L
-        PMS -.calc 1 = 1.- PZ
+        PMS -. "calc 1 = 1" .- PZ
     end
 
     CSV --> ds
     ds --> P1["MATCH page"]
     ds --> P2["PLAYER page"]
-    P2 -.parameter action: p.Player.-> P2
+    P2 -. "parameter action: p.Player" .-> P2
 ```
 
 - `matches` is the base table (one row per match), related to `shots`, `goals`, `team_momentum` and `player_match_stats` on `match_id`.
